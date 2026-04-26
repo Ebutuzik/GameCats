@@ -1,0 +1,13 @@
+The file /GameCats/GameCats/Assets/_Game/Scenes/Boot.unity is a Unity scene file and cannot be manually created or edited as a text file. Instead, it is generated and managed within the Unity Editor. 
+
+To create the Boot scene, you would typically follow these steps in the Unity Editor:
+
+1. Open Unity and load your project.
+2. In the Project window, navigate to the `Assets/_Game/Scenes` folder.
+3. Right-click in the folder and select `Create > Scene`.
+4. Name the new scene `Boot`.
+5. Save the scene.
+
+Once created, you can then add GameObjects, components, and scripts to the scene as specified in your project instructions. 
+
+If you need help with specific components or scripts to add to the Boot scene, please let me know!

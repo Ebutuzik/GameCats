@@ -1,0 +1,10 @@
+The folder `/GameCats/GameCats/Assets/_Game/Prefabs/Bosses` is intended to contain prefab templates for the bosses in your game. Since you requested the contents of this folder, I will create a basic structure for the boss prefabs, including empty prefab files for each boss type mentioned in the instructions.
+
+Here are the contents for the files in the `/GameCats/GameCats/Assets/_Game/Prefabs/Bosses` folder:
+
+1. **GiantMushroom.prefab** - This file is intentionally left blank.
+2. **ForestTroll.prefab** - This file is intentionally left blank.
+3. **DarkOwl.prefab** - This file is intentionally left blank.
+4. **ShadowCat.prefab** - This file is intentionally left blank.
+
+Each of these files will serve as placeholders for the respective boss prefabs that you will later populate with components and configurations in Unity.
